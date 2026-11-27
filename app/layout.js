@@ -8,6 +8,9 @@ export const metadata = {
     template: "%s | Bubble Shooter",
   },
   description: "Aim, match, and pop your way through 100 levels of colorful Bubble Shooter fun. Play free on desktop and mobile.",
+  other: {
+  "google-adsense-account": "ca-pub-5778194613505778",
+},
   openGraph: {
     title: "Bubble Shooter — A little pop of joy",
     description: "A colorful, free-to-play bubble popping arcade game.",
